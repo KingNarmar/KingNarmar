@@ -1,6 +1,6 @@
 # Hi, I'm Mina (KingNarmar)
 
-**Software developer building apps across industries.** I build mobile, desktop and web products with Flutter and Supabase, from database security to the screens people use.
+**Warehouse manager who builds software across industries.** I build mobile, desktop and web products with Flutter and Supabase, from database security to the screens people use.
 
 ## Featured projects
 
