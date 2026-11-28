@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mina (KingNarmar)
 
-<!--
-**KingNarmar/KingNarmar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Warehouse manager who builds warehouse software.**
 
-Here are some ideas to get you started:
+I work in warehouse operations in Dubai. I build apps that solve problems I see on the warehouse floor: tool custody, inventory, and asset tracking. I build with Flutter and Supabase.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **M.I.N.A System** (Materials Inventory Navigation Assistant): tool custody and inventory app for warehouse teams. Live on Google Play and the Microsoft Store. [Product page](https://kingnarmar.com/mina-system)
+- **[Tools Tracking](https://github.com/KingNarmar/tools_tracking)**: the offline first version of M.I.N.A. Tracks tools issued to workers, returns, custody balances, and PDF reports.
+- **[Asset Manager](https://github.com/KingNarmar/asset_manager)**: Flutter asset tracking app.
+- **[kingnarmar.com](https://kingnarmar.com)**: my software studio website (React, TypeScript, Three.js). Source: [king-narmar-website](https://github.com/KingNarmar/king-narmar-website)
+
+## Tools
+
+Flutter, Dart, Supabase, React, TypeScript, Excel VBA, Power Query.
+
+## Links
+
+[Website](https://kingnarmar.com) | [LinkedIn](https://www.linkedin.com/in/mina-bushra-733993317/)
